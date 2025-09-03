@@ -1,0 +1,33 @@
+#######################################
+# Syntax Coloring Map For ESPSleepyToggle
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+ESPSleepyToggle	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+update	KEYWORD2
+isDeepAwake	KEYWORD2
+goToSleep	KEYWORD2
+printWakeupReason	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+ESP_SLEEP_WAKEUP_GPIO	LITERAL1
+ESP_SLEEP_WAKEUP_EXT0	LITERAL1
+ESP_SLEEP_WAKEUP_EXT1	LITERAL1
+ESP_SLEEP_WAKEUP_TIMER	LITERAL1
+ESP_GPIO_WAKEUP_GPIO_LOW	LITERAL1
+WAKE_ON_LOW	LITERAL1
+WAKE_ON_HIGH	LITERAL1
+SLEEP_MODE_LIGHT	LITERAL1
+SLEEP_MODE_DEEP	LITERAL1
